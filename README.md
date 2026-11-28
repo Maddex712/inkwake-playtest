@@ -1,0 +1,46 @@
+# Inkwake playtest
+
+Inkwake is a cozy cartography roguelite. You sail a small boat into waters nobody has charted, ink the coastlines as you find them, and get home before the rations run out.
+
+This is an early playtest build. Thank you for trying it.
+
+## Download
+
+Get the latest files from **[Releases](../../releases/latest)**:
+
+- **Windows 10 or 11:** `Inkwake-playtest-win.zip`
+- **Linux or Steam Deck:** `Inkwake-playtest-linux.tar.gz`
+
+## Windows
+
+1. Unzip the file anywhere, for example your Desktop.
+2. Open the `Inkwake` folder and run `Inkwake.exe`.
+3. Windows may show "Windows protected your PC", because the game isn't signed yet. Click **More info**, then **Run anyway**.
+
+Steam doesn't need to be running. F11 or Alt+Enter switches fullscreen.
+
+## Steam Deck
+
+1. Hold the power button and choose **Switch to Desktop**.
+2. Download the `.tar.gz`, right-click it and choose **Extract Here**.
+3. In Steam, choose **Games**, then **Add a Non-Steam Game to My Library**, then **Browse**. Set the file filter to "All files" and pick `Inkwake/inkwake.sh`.
+4. Go back to Gaming Mode and start Inkwake from your library. It opens fullscreen.
+
+## Linux
+
+```sh
+tar -xzf Inkwake-playtest-linux.tar.gz
+./Inkwake/inkwake.sh
+```
+
+## Controls
+
+Mouse and keyboard, or any gamepad. The first voyage is a tutorial that walks you through everything.
+
+## Saves
+
+Your progress stays on your computer and carries over to newer playtest builds.
+
+## Feedback
+
+Tell me anything: where you got stuck, what felt slow, what you kept coming back for, and any bugs, along with what you were doing at the time. Screenshots help a lot.
