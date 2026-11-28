@@ -1,8 +1,23 @@
 # Inkwake beta
 
+![The Inkwake title screen: the harbour of Saltmark among green islands](screenshots/title.jpg)
+
 Inkwake is a cozy cartography roguelite. You sail a small boat into waters nobody has charted, ink the coastlines as you find them, and get home before the rations run out.
 
 This is the beta. Thank you for trying it.
+
+## In the game
+
+![Sailing the Quiet Shallows, with the route home dotted in red ink](screenshots/sailing.jpg)
+
+| | |
+|---|---|
+| ![Charting Saltmarsh Isle while a line is out for fish](screenshots/fishing.jpg) | ![An encounter at sea: the fishing fleet](screenshots/encounter.jpg) |
+| Chart islands, fill the codex and cast a line between legs | Every voyage brings people and trouble to decide on |
+| ![The Pale Expanse, a cold water of ice floes and grey rock](screenshots/pale-expanse.jpg) | ![The captain's book: choose a water, a difficulty and a contract](screenshots/captains-book.jpg) |
+| Six waters to unlock, from warm shallows to the Pale Expanse | The captain's book: pick a water, a difficulty and a contract |
+
+![The chandlery, where renown buys new colours for the land and paint for the boat](screenshots/chandlery.jpg)
 
 ## Download
 
