@@ -1,8 +1,8 @@
-# Inkwake playtest
+# Inkwake beta
 
 Inkwake is a cozy cartography roguelite. You sail a small boat into waters nobody has charted, ink the coastlines as you find them, and get home before the rations run out.
 
-This is an early playtest build. Thank you for trying it.
+This is the beta. Thank you for trying it.
 
 ## Download
 
@@ -39,7 +39,7 @@ Mouse and keyboard, or any gamepad. The first voyage is a tutorial that walks yo
 
 ## Saves
 
-Your progress stays on your computer and carries over to newer playtest builds.
+Your progress stays on your computer and carries over to newer beta builds.
 
 ## Feedback
 
