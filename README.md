@@ -24,7 +24,11 @@ This is the beta. Thank you for trying it.
 Get the latest files from **[Releases](../../releases/latest)**:
 
 - **Windows 10 or 11:** `Inkwake-playtest-win.zip`
+- **Mac with Apple Silicon (M1 or newer):** `Inkwake-playtest-mac-apple-silicon.zip`
+- **Mac with an Intel chip:** `Inkwake-playtest-mac-intel.zip`
 - **Linux or Steam Deck:** `Inkwake-playtest-linux.tar.gz`
+
+Not sure which Mac you have? Open the Apple menu and choose **About This Mac**. It says **Chip: Apple M…** or **Processor: Intel**.
 
 ## Windows
 
@@ -33,6 +37,20 @@ Get the latest files from **[Releases](../../releases/latest)**:
 3. Windows may show "Windows protected your PC", because the game isn't signed yet. Click **More info**, then **Run anyway**.
 
 Steam doesn't need to be running. F11 or Alt+Enter switches fullscreen.
+
+## Mac
+
+1. Download the zip for your Mac. Safari unzips it for you; otherwise double-click it.
+2. Drag `Inkwake` into your **Applications** folder.
+3. The game isn't signed by Apple yet, so macOS will refuse to open it and may call it damaged. It isn't. Open **Terminal** (in Applications, then Utilities), paste this line and press Return:
+
+   ```sh
+   xattr -cr /Applications/Inkwake.app && codesign --force --deep --sign - /Applications/Inkwake.app
+   ```
+
+4. Open Inkwake from Applications. You only need step 3 once per download.
+
+Needs macOS 11 or newer. Steam doesn't need to be running. The green window button or Ctrl+Cmd+F switches fullscreen.
 
 ## Steam Deck
 
